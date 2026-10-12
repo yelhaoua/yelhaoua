@@ -1,63 +1,87 @@
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=600&height=70&duration=4000&lines=Hello+World!+👋;+I'm+Yaakoub+Elhaouari;Full-Stack+Web+Developer;" />
-</h1>
+ <div align="center">
 
-<h3 align="center">Full-Stack Web Developer from Morocco 🇲🇦</h3>
+# Yaakoub Elhaouari
 
-<br/>
+### Software Developer | Full-Stack Web Development
 
-<div align="start">
- 
- 🔭 Currently studying at <b>Zone 01 Oujda</b>  
- 🌱 Currently learning <b>Go , Java , Rust</b>  
- 🎯 Goal: <b>Become a professional software engineer</b>  
- 💻 Passionate about building real-world web applications  
+Building practical web applications and strengthening my software engineering skills.
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Full-Stack+Web+Developer;Backend+%26+Database+Development;Learning+Go%2C+Java+%26+Rust;Always+Building.+Always+Learning.)](https://git.io/typing-svg)
+
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yacobelhaouarii@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yaacoub-el-haouari-ba742529a/)
+[![GitHub](https://img.shields.io/badge/GitHub-yelhaoua-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/yelhaoua)
 
 </div>
- 
-<div align="center"> 
-  <a href="mailto:yacobelhaouarii@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://www.linkedin.com/in/yaacoub-el-haouari-ba742529a/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</div>
 
-<hr/>
+---
 
-<h2 align="center">⚒️ Languages • Frameworks • Tools ⚒️</h2>
+## 👨‍💻 About Me
 
+I'm a developer from Morocco 🇲🇦, currently studying at **Zone01 Oujda** and working toward becoming a professional software engineer.
+
+- 💻 Interested in full-stack development and software architecture.
+- ⚙️ Building web applications with modern frontend and backend technologies.
+- 🗄️ Interested in databases, APIs, and backend engineering.
+- 🌱 Exploring Go, Java, and Rust.
+- 🎯 Focused on writing maintainable code, solving problems, and continuously improving my engineering skills.
+
+---
+
+## 🛠️ Technical Skills
 
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=javascript,nextjs,php,mysql,sqlite,go" />
-    <br/>
-    <img src="https://skillicons.dev/icons?i=git,github,bash,vscode" />
-    <br/>
-    <img src="https://skillicons.dev/icons?i=html,css,tailwind" />
-<br/>
-<hr/>
 
-<!-- <div align="center">
-   
-<h2 align="center"> 
-    📊 GitHub Analytics
-</h2>
-<br/>
+### Languages & Backend
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yelhaoua\&theme=github_dark)
-![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yelhaoua\&theme=github_dark)
-![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=haitbenal\&theme=github_dark)  
-</div> -->
+<img src="https://skillicons.dev/icons?i=go,js,php,mysql,sqlite&theme=dark" alt="Go, JavaScript, PHP, MySQL, SQLite" />
 
+### Frontend Development
 
+<img src="https://skillicons.dev/icons?i=nextjs,html,css,tailwind&theme=dark" alt="Next.js, HTML, CSS, Tailwind CSS" />
 
-<h2 align="center">📌 About Me</h2>
+### Tools & Development Environment
 
-<div align="start">
-I am a motivated web developer with a strong interest in full-stack development.  
-I enjoy solving problems, learning new technologies, and building scalable web applications.  
-Currently focused on improving my backend and system design skills.
+<img src="https://skillicons.dev/icons?i=git,github,bash,vscode&theme=dark" alt="Git, GitHub, Bash, VS Code" />
+
 </div>
 
+---
+
+## 🚀 Featured Projects
+
+Explore my repositories to see what I'm building, how I solve problems, and how my skills are evolving.
+
+- **Web Applications** — Frontend interfaces and full-stack development.
+- **Backend Systems** — APIs, business logic, authentication, and database integration.
+- **Programming Projects** — Exploring software engineering concepts and improving problem-solving skills.
+
+📌 [Explore all my repositories →](https://github.com/yelhaoua?tab=repositories)
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img src="https://github-readme-stats-fast.vercel.app/api?username=yelhaoua&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics" />
+
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=yelhaoua&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used programming languages" />
+
 <br/>
+
+<img src="https://github-readme-streak-stats-eight.vercel.app/?user=yelhaoua&theme=tokyonight&hide_border=true" width="70%" alt="GitHub contribution streak" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 🤝 Let's Connect
+
+Interested in software development, backend engineering, and building useful applications.
+
+**Learn · Build · Improve**
+
+</div>
