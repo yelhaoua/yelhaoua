@@ -23,7 +23,7 @@ I'm a developer from Morocco 🇲🇦, currently studying at **Zone01 Oujda** an
 - 💻 Interested in full-stack development and software architecture.
 - ⚙️ Building web applications with modern frontend and backend technologies.
 - 🗄️ Interested in databases, APIs, and backend engineering.
-- 🌱 Exploring Go, Java, and Rust.
+- 🌱 Exploring Java, and Rust.
 - 🎯 Focused on writing maintainable code, solving problems, and continuously improving my engineering skills.
 
 ---
